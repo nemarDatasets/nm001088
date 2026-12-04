@@ -1,0 +1,18 @@
+{
+    "TaskName": "LRClick",
+    "Manufacturer": "Elekta",
+    "PowerLineFrequency": 50,
+    "SamplingFrequency": 256.0,
+    "SoftwareFilters": "n/a",
+    "RecordingDuration": 1713.99609375,
+    "RecordingType": "continuous",
+    "EEGReference": "n/a",
+    "EEGGround": "n/a",
+    "EEGPlacementScheme": "n/a",
+    "EEGChannelCount": 65,
+    "EOGChannelCount": 1,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0
+}
