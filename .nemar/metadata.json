@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Wiens, Stefan": {
+      "orcid": "0000-0003-4531-4313"
+    },
+    "Eklund, Rasmus": {},
+    "Gerdfeldter, Billy": {
+      "orcid": "0000-0002-3222-8056"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17045/sthlmuni.13067018",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001088",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001088",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Open data: The early but not the late neural correlate of auditory awareness reflects lateralized experiences",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.08 GB (58 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw EEG dataset from 28 participants performing a lateralized click detection task (LRClick), collected to study the neural correlates of auditory awareness. The data accompany a study examining whether the early and late neural correlates of auditory awareness reflect lateralized experiences. This deposit is a signal-identical BIDS conversion of the original figshare release.",
+  "methods_description": "EEG was recorded from 28 participants during the LRClick task at a sampling frequency of 256 Hz (Elekta device per sidecar). The original data were converted to BIDS EEG format without altering signal values.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory awareness"
+    },
+    {
+      "term": "neural correlates of consciousness"
+    },
+    {
+      "term": "lateralization"
+    },
+    {
+      "term": "Auditory Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+    }
+  ],
+  "source_hash": "0da22fcfbb135e27945f7a64be94a2541185122eabaf0c894afe0491c07484c1"
+}
