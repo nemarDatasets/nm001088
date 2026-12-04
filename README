@@ -20,7 +20,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 ## Licence and ethics status (2026-12-04)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: not stated in the source metadata converted here.
+- Ethics approvals recorded in dataset_description.json: Stockholm University (Declaration of Helsinki; ethical review and approval not required in accordance with local law and institutional requirements; written informed consent obtained from all participants; DOI 10.1016/j.neuropsychologia.2021.107910).
 
 ## At a glance
 
