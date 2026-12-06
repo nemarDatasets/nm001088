@@ -1,0 +1,36 @@
+{
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Duration of the event (measured from onset) in seconds. Must be zero, positive, or n/a if unavailable. A zero value indicates an impulse event.",
+    "Units": "s"
+  },
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Onset (in seconds) of the event, measured from the beginning of the acquisition of the first data point stored in the corresponding recording file. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "sample": {
+    "LongName": "Event sample",
+    "Description": "Onset of the event according to the sampling scheme of the recorded modality: the sample index in the recording file the events.tsv accompanies, the first sample being 0."
+  },
+  "trial_type": {
+    "LongName": "Event category",
+    "Description": "Primary categorisation of each event: the name or label of the event as stored in the source marker or annotation."
+  },
+  "value": {
+    "LongName": "Event marker value",
+    "Description": "Marker value associated with the event, as stored in the source (trigger code or event code).",
+    "Levels": {
+      "1": "Crit/L/A/C",
+      "2": "Crit/L/A/I",
+      "3": "Crit/L/U/C",
+      "4": "Crit/L/U/I",
+      "5": "Crit/R/A/C",
+      "6": "Crit/R/A/I",
+      "7": "Crit/R/U/C",
+      "8": "Crit/R/U/I",
+      "10": "Catch/A/I",
+      "12": "Catch/U/I"
+    }
+  }
+}
