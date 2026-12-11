@@ -1,18 +1,23 @@
 {
-    "TaskName": "LRClick",
-    "Manufacturer": "Elekta",
-    "PowerLineFrequency": 50,
-    "SamplingFrequency": 256.0,
-    "SoftwareFilters": "n/a",
-    "RecordingDuration": 1571.99609375,
-    "RecordingType": "continuous",
-    "EEGReference": "n/a",
-    "EEGGround": "n/a",
-    "EEGPlacementScheme": "n/a",
-    "EEGChannelCount": 65,
-    "EOGChannelCount": 1,
-    "ECGChannelCount": 0,
-    "EMGChannelCount": 0,
-    "MiscChannelCount": 0,
-    "TriggerChannelCount": 0
+  "TaskName": "LRClick",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 256.0,
+  "SoftwareFilters": {
+    "Anti-aliasing / downsampling": {
+      "Description": "Acquired at 1024 Hz on BioSemi ActiveTwo and downsampled to 256 Hz upstream by the authors prior to BrainVision BIDS export in AAN_LRclick_bids_EEG.zip."
+    }
+  },
+  "RecordingDuration": 1571.99609375,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 65,
+  "EOGChannelCount": 1,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "ActiveTwo"
 }

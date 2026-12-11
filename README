@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Open data: The early but not the late neural correlate of auditory awareness reflects lateralized experiences. This deposit contains 28 participant(s); 28 EEG recording(s); task(s): LRClick. Source record: https://su.figshare.com/articles/dataset/Open_data_The_early_but_not_the_late_neural_correlate_of_auditory_awareness_reflects_lateralized_experiences/13067018/1.
+BIDS (`derivative`, upstream-downsampled from 1024 Hz to 256.0 Hz) EEG dataset: Open data: The early but not the late neural correlate of auditory awareness reflects lateralized experiences. This deposit contains 28 participant(s); 28 EEG recording(s); task(s): LRClick. Source record: https://su.figshare.com/articles/dataset/Open_data_The_early_but_not_the_late_neural_correlate_of_auditory_awareness_reflects_lateralized_experiences/13067018/1.
 ﻿References
 ----------
 Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896). https://doi.org/10.21105/joss.01896
@@ -11,11 +11,11 @@ Pernet, C. R., Appelhoff, S., Gorgolewski, K. J., Flandin, G., Phillips, C., Del
 
 ## Citation and contact
 
-Wiens, Stefan, Eklund, Rasmus, Gerdfeldter, Billy. "Open data: The early but not the late neural correlate of auditory awareness reflects lateralized experiences". https://su.figshare.com/articles/dataset/Open_data_The_early_but_not_the_late_neural_correlate_of_auditory_awareness_reflects_lateralized_experiences/13067018/1. This deposit is a signal-identical BIDS conversion of that release.
+Wiens, Stefan, Eklund, Rasmus, Gerdfeldter, Billy. "Open data: The early but not the late neural correlate of auditory awareness reflects lateralized experiences". https://su.figshare.com/articles/dataset/Open_data_The_early_but_not_the_late_neural_correlate_of_auditory_awareness_reflects_lateralized_experiences/13067018/1.
 
 ## Conversion
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 256.0 Hz.
+Converted from the authors' Figshare release `AAN_LRclick_bids_EEG.zip` (`10.17045/sthlmuni.13067018`, v1). Per the Figshare metadata (`AAN_LRclick_README_figshare.txt`) and Eklund, Gerdfeldter, & Wiens (2021, *Neuropsychologia* 158:107910), the original EEG recordings were acquired with a **BioSemi ActiveTwo** system at **1024 Hz**, and the authors downsampled the continuous recordings to **256 Hz** and exported them to BrainVision (`.eeg`/`.vhdr`/`.vmrk`) format in `AAN_LRclick_bids_EEG.zip` (referred to in Figshare as *"the downsampled data in bids format"*). Accordingly, `DatasetType` is set to `derivative`, `*_eeg.json` sidecars record `Manufacturer="BioSemi"`, `ManufacturersModelName="ActiveTwo"`, and `SamplingFrequency=256.0` Hz, and `GeneratedBy` documents this inherited upstream 1024 Hz -> 256 Hz downsampling and BIDS conversion (no additional ICA, epoching, or 1–30 Hz bandpass from `preprocess.py` has been applied to these continuous BrainVision files).
 
 ## Licence and ethics status (2026-12-04)
 
@@ -24,4 +24,4 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 
 ## At a glance
 
-- 28 participant(s); 28 EEG recording(s); task(s): LRClick; device (sidecar): Elekta; sampling 256.0 Hz (conversion is signal-identical; details in Conversion above).
+- 28 participant(s); 28 EEG recording(s); task(s): LRClick; device (sidecar): BioSemi ActiveTwo (acquired at 1024 Hz, upstream-downsampled to 256.0 Hz).

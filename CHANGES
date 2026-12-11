@@ -1,3 +1,8 @@
+1.0.2 2026-12-11
+  - Reconciled Manufacturer ("BioSemi") and ManufacturersModelName ("ActiveTwo") across all 28 *_eeg.json sidecars and README (replacing erroneous "Elekta") to match Figshare 13067018 metadata and Eklund et al. (2021, doi:10.1016/j.neuropsychologia.2021.107910).
+  - Distinguished 1024 Hz BioSemi ActiveTwo acquisition from the 256 Hz deposited rate: set DatasetType="derivative", added GeneratedBy and SoftwareFilters documenting the authors' inherited upstream downsampling (1024 Hz -> 256 Hz) in AAN_LRclick_bids_EEG.zip, pinned SourceDatasets Version "1", scrubbed unchanged-signal boilerplate, and added .gitattributes.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-06
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 10 entries are "not documented upstream") (enrich_events).
 
