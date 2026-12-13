@@ -15,13 +15,19 @@ Wiens, Stefan, Eklund, Rasmus, Gerdfeldter, Billy. "Open data: The early but not
 
 ## Conversion
 
-Converted from the authors' Figshare release `AAN_LRclick_bids_EEG.zip` (`10.17045/sthlmuni.13067018`, v1). Per the Figshare metadata (`AAN_LRclick_README_figshare.txt`) and Eklund, Gerdfeldter, & Wiens (2021, *Neuropsychologia* 158:107910), the original EEG recordings were acquired with a **BioSemi ActiveTwo** system at **1024 Hz**, and the authors downsampled the continuous recordings to **256 Hz** and exported them to BrainVision (`.eeg`/`.vhdr`/`.vmrk`) format in `AAN_LRclick_bids_EEG.zip` (referred to in Figshare as *"the downsampled data in bids format"*). Accordingly, `DatasetType` is set to `derivative`, `*_eeg.json` sidecars record `Manufacturer="BioSemi"`, `ManufacturersModelName="ActiveTwo"`, and `SamplingFrequency=256.0` Hz, and `GeneratedBy` documents this inherited upstream 1024 Hz -> 256 Hz downsampling and BIDS conversion (no additional ICA, epoching, or 1–30 Hz bandpass from `preprocess.py` has been applied to these continuous BrainVision files).
+Converted from the authors' Figshare release `AAN_LRclick_bids_EEG.zip` (`10.17045/sthlmuni.13067018.v1`, v1). Per the Figshare metadata (`AAN_LRclick_README_figshare.txt`) and Eklund, Gerdfeldter, & Wiens (2021, *Neuropsychologia* 158:107910), the original EEG recordings were acquired with a **BioSemi ActiveTwo** system at **1024 Hz**, and the authors downsampled the continuous recordings to **256 Hz** and exported them to BrainVision (`.eeg`/`.vhdr`/`.vmrk`) format in `AAN_LRclick_bids_EEG.zip` (referred to in Figshare as *"the downsampled data in bids format"*). Accordingly, `DatasetType` is set to `derivative`, `*_eeg.json` sidecars record `Manufacturer="BioSemi"`, `ManufacturersModelName="ActiveTwo"`, and `SamplingFrequency=256.0` Hz, and `GeneratedBy` documents this inherited upstream 1024 Hz -> 256 Hz downsampling and BIDS conversion (no additional ICA, epoching, or 1–30 Hz bandpass from `preprocess.py` has been applied to these continuous BrainVision files).
 
 ## Licence and ethics status (2026-12-04)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Stockholm University (Declaration of Helsinki; ethical review and approval not required in accordance with local law and institutional requirements; written informed consent obtained from all participants; DOI 10.1016/j.neuropsychologia.2021.107910).
+- Ethics exemption, quoted exactly from section 2.1 (Participants) of Eklund et al. (2021), doi:10.1016/j.neuropsychologia.2021.107910: "Ethical review and approval were not required for the study on human participants in accordance with local law and institutional requirements." The same quotation is recorded in dataset_description.json.
 
 ## At a glance
 
 - 28 participant(s); 28 EEG recording(s); task(s): LRClick; device (sidecar): BioSemi ActiveTwo (acquired at 1024 Hz, upstream-downsampled to 256.0 Hz).
+
+## Converted scope and source version
+
+This copy contains the 28 continuous BrainVision EEG recordings from the version-1 archive `AAN_LRclick_bids_EEG.zip`, with BIDS sidecars and a separate automated summary in `derivatives/neuralreport/`. The source README states that 28 volunteers were recorded; the paper excluded two from its analyses, while this deposit retains all 28 shared recordings. The task label `LRClick` is retained from the upstream BIDS filenames and denotes the left/right auditory-click task.
+
+The seven-file Figshare release also contains a supplementary PDF, its README, and four archives containing experiment scripts, behavioral logs, EEG analysis scripts, and analysis results. Those six files and the original EEG ZIP are not included here. The upstream EEG has already been downsampled from 1024 Hz to 256 Hz; it is therefore described as a derivative. The original release remains available at https://doi.org/10.17045/sthlmuni.13067018.v1 under CC BY 4.0.

@@ -1,3 +1,8 @@
+1.0.3 2026-12-13
+  - Pin the converted Figshare version DOI to 10.17045/sthlmuni.13067018.v1 and use the record creator names in their published order.
+  - Replace the composed ethics summary with the exact exemption sentence from section 2.1 of the associated paper.
+  - Document the 28-recording converted scope and omitted source files, retain the source-derived task label and inherited-downsampling description, and add the CC-BY-4.0 licence notice. Recording data are unchanged.
+
 1.0.2 2026-12-11
   - Reconciled Manufacturer ("BioSemi") and ManufacturersModelName ("ActiveTwo") across all 28 *_eeg.json sidecars and README (replacing erroneous "Elekta") to match Figshare 13067018 metadata and Eklund et al. (2021, doi:10.1016/j.neuropsychologia.2021.107910).
   - Distinguished 1024 Hz BioSemi ActiveTwo acquisition from the 256 Hz deposited rate: set DatasetType="derivative", added GeneratedBy and SoftwareFilters documenting the authors' inherited upstream downsampling (1024 Hz -> 256 Hz) in AAN_LRclick_bids_EEG.zip, pinned SourceDatasets Version "1", scrubbed unchanged-signal boilerplate, and added .gitattributes.

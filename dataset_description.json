@@ -3,32 +3,32 @@
   "BIDSVersion": "1.4.0",
   "DatasetType": "derivative",
   "Authors": [
-    "Wiens, Stefan",
-    "Eklund, Rasmus",
-    "Gerdfeldter, Billy"
+    "Stefan Wiens",
+    "Rasmus Eklund",
+    "Billy Gerdfeldter"
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.17045/sthlmuni.13067018",
+      "DOI": "10.17045/sthlmuni.13067018.v1",
       "Version": "1",
       "URL": "https://su.figshare.com/articles/dataset/Open_data_The_early_but_not_the_late_neural_correlate_of_auditory_awareness_reflects_lateralized_experiences/13067018/1"
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "ReferencesAndLinks": [
     "https://su.figshare.com/articles/dataset/Open_data_The_early_but_not_the_late_neural_correlate_of_auditory_awareness_reflects_lateralized_experiences/13067018/1",
     "https://doi.org/10.1016/j.neuropsychologia.2021.107910"
   ],
   "EthicsApprovals": [
-    "Stockholm University (Declaration of Helsinki; ethical review and approval not required in accordance with local law and institutional requirements; written informed consent obtained from all participants)"
+    "Ethical review and approval were not required for the study on human participants in accordance with local law and institutional requirements."
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "GeneratedBy": [
     {
       "Name": "Authors' BioSemi ActiveTwo -> BrainVision BIDS export (AAN_LRclick_bids_EEG.zip)",
-      "Description": "Original 64+2 channel EEG was acquired with a BioSemi ActiveTwo system at 1024 Hz (Eklund, Gerdfeldter, & Wiens, 2021, Neuropsychologia 158:107910), then downsampled to 256 Hz and exported to BrainVision BIDS format (AAN_LRclick_bids_EEG.zip) by the original authors prior to release at doi:10.17045/sthlmuni.13067018 (v1).",
-      "CodeURL": "https://doi.org/10.17045/sthlmuni.13067018"
+      "Description": "Original 64+2 channel EEG was acquired with a BioSemi ActiveTwo system at 1024 Hz (Eklund, Gerdfeldter, & Wiens, 2021, Neuropsychologia 158:107910), then downsampled to 256 Hz and exported to BrainVision BIDS format (AAN_LRclick_bids_EEG.zip) by the original authors prior to release at doi:10.17045/sthlmuni.13067018.v1 (v1).",
+      "CodeURL": "https://doi.org/10.17045/sthlmuni.13067018.v1"
     }
   ]
 }
