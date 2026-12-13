@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Open data: The early but not the late neural correlate of auditory awareness reflects lateralized experiences",
-  "description": "EEG recordings from 28 participants performing a lateralized click detection task (LRClick) to study the neural correlates of auditory awareness. The data show that the early, but not the late, correlate of auditory awareness reflects lateralized experiences. Data were recorded with a BioSemi ActiveTwo system, downsampled to 256 Hz, and released in BIDS format with BrainVision files.",
-  "methods_description": "64+2 channel EEG was acquired with a BioSemi ActiveTwo system at 1024 Hz. The authors downsampled the continuous recordings to 256 Hz and exported them to BrainVision format in BIDS. No further ICA, epoching, or bandpass filtering was applied to the released files.",
+  "description": "EEG recordings from 28 participants performing a left/right auditory click task, supporting a study of the neural correlates of auditory awareness and whether the early correlate reflects lateralized experiences. The data are a BIDS derivative of the authors' Figshare release, downsampled from 1024 Hz to 256 Hz and stored in BrainVision format.",
+  "methods_description": "Original 64+2 channel EEG was acquired with a BioSemi ActiveTwo system at 1024 Hz. The authors downsampled the continuous recordings to 256 Hz and exported them to BrainVision format in BIDS structure. No further ICA, epoching or bandpass filtering was applied to the released files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,6 +15,13 @@
     },
     "Gerdfeldter, Billy": {
       "orcid": "0000-0002-3222-8056"
+    },
+    "Stefan Wiens": {
+      "orcid": "0000-0003-4531-4313"
+    },
+    "Rasmus Eklund": {},
+    "Billy Gerdfeldter": {
+      "orcid": "0000-0002-3222-8056"
     }
   },
   "keywords": [
@@ -25,20 +32,31 @@
       "term": "auditory awareness"
     },
     {
-      "term": "Auditory Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
-    },
-    {
-      "term": "Consciousness",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
+      "term": "neural correlates of consciousness"
     },
     {
       "term": "lateralization"
     },
     {
-      "term": "event-related potentials"
+      "term": "auditory click"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Consciousness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003244"
+    },
+    {
+      "term": "Auditory Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+    },
+    {
+      "term": "BioSemi ActiveTwo"
     }
   ],
   "related_identifiers": [
@@ -71,6 +89,11 @@
       "identifier": "10.1016/j.neuropsychologia.2021.107910",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17045/sthlmuni.13067018.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -91,5 +114,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "29cf4b296e791b4fb67352ef837fcd18074d5ba8641b550c1ec6fabff31f1841"
+  "source_hash": "b240eb53f82c4cda3d632d31a67e88362d7a1e4a63be42496d2ce5106fd7d994"
 }
