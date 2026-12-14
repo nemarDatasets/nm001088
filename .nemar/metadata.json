@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: The early but not the late neural correlate of auditory awareness reflects lateralized experiences",
-  "description": "EEG recordings from 28 participants performing a left/right auditory click task, collected to study the neural correlates of auditory awareness and whether early and late correlates reflect lateralized experiences. The data were originally acquired with a BioSemi ActiveTwo system at 1024 Hz. This BIDS derivative contains continuous BrainVision recordings downsampled to 256 Hz by the original authors.",
-  "methods_description": "Original 64+2 channel EEG was acquired with a BioSemi ActiveTwo system at 1024 Hz. The authors downsampled the continuous recordings to 256 Hz and exported them to BrainVision format in BIDS structure. No further ICA, epoching, or bandpass filtering was applied to the shared files.",
+  "description": "EEG recordings from 28 participants performing a left/right auditory click task, used to study the early and late neural correlates of auditory awareness and whether they reflect lateralized experiences. Data were acquired with a BioSemi ActiveTwo system (64+2 channels) at 1024 Hz. This BIDS derivative contains the continuous recordings downsampled to 256 Hz and exported in BrainVision format.",
+  "methods_description": "Continuous EEG was recorded with a BioSemi ActiveTwo system (64 scalp channels, a nose channel, and EOG) at 1024 Hz. The original authors downsampled the data to 256 Hz and exported them to BrainVision format with BIDS sidecars. No additional ICA, epoching, or bandpass filtering was applied to the deposited files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,15 +25,20 @@
       "term": "auditory awareness"
     },
     {
-      "term": "neural correlates of consciousness"
+      "term": "Auditory Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+    },
+    {
+      "term": "event-related potentials"
     },
     {
       "term": "lateralization"
     },
     {
-      "term": "Auditory Perception",
+      "term": "Consciousness",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
     }
   ],
   "related_identifiers": [
@@ -91,5 +96,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "eb9986ce21e288e00a45ee71807af87e54b6bcc98c9df4148e59dbe19b8fec20"
+  "source_hash": "a60daf8022e91306aa6098b12014045377fceee65a93ebfde99c21f849979947"
 }
