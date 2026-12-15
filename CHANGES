@@ -1,4 +1,4 @@
-1.0.5 2026-12-14
+1.0.5	2026-12-15
   - Correct the inherited channels.tsv unit labels from V to µV to match the 0.1 µV calibration declared by the original BrainVision headers; no sample rescaling.
   - Name each omitted source file and its reason in README; correct the historical reference to an unshipped event-provenance table. Recording data are unchanged.
 
