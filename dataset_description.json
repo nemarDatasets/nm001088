@@ -30,5 +30,6 @@
       "Description": "Original 64+2 channel EEG was acquired with a BioSemi ActiveTwo system at 1024 Hz (Eklund, Gerdfeldter, & Wiens, 2021, Neuropsychologia 158:107910), then downsampled to 256 Hz and exported to BrainVision BIDS format (AAN_LRclick_bids_EEG.zip) by the original authors prior to release at doi:10.17045/sthlmuni.13067018.v1 (v1).",
       "CodeURL": "https://doi.org/10.17045/sthlmuni.13067018.v1"
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001088"
 }
