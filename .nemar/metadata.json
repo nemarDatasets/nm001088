@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: The early but not the late neural correlate of auditory awareness reflects lateralized experiences",
-  "description": "EEG recordings from 28 participants performing a left/right auditory click task, used to study the early and late neural correlates of auditory awareness and whether they reflect lateralized experiences. Data were acquired with a BioSemi ActiveTwo system (64+2 channels) at 1024 Hz. This BIDS derivative contains the continuous recordings downsampled to 256 Hz and exported in BrainVision format.",
-  "methods_description": "Continuous EEG was recorded with a BioSemi ActiveTwo system (64 scalp channels, a nose channel, and EOG) at 1024 Hz. The original authors downsampled the data to 256 Hz and exported them to BrainVision format with BIDS sidecars. No additional ICA, epoching, or bandpass filtering was applied to the deposited files.",
+  "description": "EEG recordings from 28 participants performing a left/right auditory click task, used to study the early and late neural correlates of auditory awareness and whether they reflect lateralized experiences. Data were acquired with a 64+2 channel BioSemi ActiveTwo system at 1024 Hz and released by the original authors downsampled to 256 Hz in BrainVision BIDS format. This copy is a derivative of the Stockholm University figshare release.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (64 scalp channels plus nose and EOG channels) at 1024 Hz. The original authors downsampled the continuous recordings to 256 Hz and exported them to BrainVision format with BIDS sidecars.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,15 +30,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
     },
     {
-      "term": "event-related potentials"
+      "term": "Consciousness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
     },
     {
       "term": "lateralization"
     },
     {
-      "term": "Consciousness",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
+      "term": "event-related potentials"
     }
   ],
   "related_identifiers": [
@@ -96,5 +96,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a60daf8022e91306aa6098b12014045377fceee65a93ebfde99c21f849979947"
+  "source_hash": "cc384679ad77c31fa8aa60f0179217fe3481b058b739b7c32f5776821ad0fe4b"
 }
